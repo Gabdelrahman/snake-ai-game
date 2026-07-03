@@ -129,7 +129,7 @@ def train():
 
             if score > record:
                 record = score
-                agent.model.save
+                agent.model.save()
             print ("games" , agent.n_games, "score", score, "record", record)
 
             plot_scores.append(score)
